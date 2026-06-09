@@ -11,7 +11,7 @@ class TermsRepository {
 
     String data =
     await rootBundle.loadString(
-      'packages/glossary_package/assets/data/Terms.json',
+      'assets/data/Terms.json',
     );
 
 
