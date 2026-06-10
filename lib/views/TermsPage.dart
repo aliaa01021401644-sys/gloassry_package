@@ -12,6 +12,12 @@ class TermsPage extends StatefulWidget {
       _TermsPageState();
 }
 
+
+
+
+
+
+
 class _TermsPageState
     extends State<TermsPage> {
 

@@ -7,6 +7,9 @@ import '../models/termsModel.dart';
 class TermsViewModel
     extends ChangeNotifier {
 
+
+
+
   final TermsRepository repository;
 
   TermsViewModel(this.repository);
@@ -16,6 +19,8 @@ class TermsViewModel
   List<Term> filteredTerms = [];
 
   bool isLoading = false;
+
+
 
   Future<void> loadTerms() async {
 
